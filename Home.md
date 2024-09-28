@@ -1,5 +1,5 @@
 ## Sobre:
-> Este projeto tem como objetivo ser uma homenagem aos 470 anos da cidade de São Paulo, uma metrópole grandiosa e multicultural. Com uma população diversa e uma infinidade de locais e eventos para conhecer, São Paulo é um verdadeiro caldeirão cultural. Para celebrar essa rica diversidade e facilitar o acesso aos eventos da cidade, apresentamos o "Imagine Events", um aplicativo inovador desenvolvido em Flutter.
+> Este projeto tem como objetivo ser um guia de eventos da cidade de São Paulo, uma metrópole grandiosa e multicultural. Com uma população diversa e uma infinidade de locais e eventos para conhecer, São Paulo é um verdadeiro caldeirão cultural. Para celebrar essa rica diversidade e facilitar o acesso aos eventos da cidade, apresentamos o "EVENTURA", um aplicativo inovador desenvolvido em Flutter.
 
 #### O Que é o EVENTURA?
 >Originalmente desenvolvido como um projeto de escola, o EVENTURA é um aplicativo que Visa mostrar ao público lugares, eventos e shows que a grande metrópole São Paulo a oferecer.
